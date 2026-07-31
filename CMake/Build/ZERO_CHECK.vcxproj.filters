@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\GitHub\Neural Network\CMake\Build\CMakeFiles\e36bc65e9a60a685b0ed6d93da1364bb\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6020D688-88C4-3E03-9032-32E0F6454BAC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
